@@ -1,5 +1,7 @@
 This project demonstrates a real-time object detection solution leveraging a Raspberry Pi and a powerful PC, interconnected via the MQTT messaging protocol.
 
+![ProgettoArchitettura](https://github.com/user-attachments/assets/de08f760-d883-4884-97fd-fdb525b02afd)
+
 The system operates with two primary components:
 
 *   **Raspberry Pi Application (rpi_app):** Responsible for capturing live video feeds (e.g., from a camera connected to the RPi) and transmitting raw image data to the central MQTT broker.
